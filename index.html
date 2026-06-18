@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5b942" />
+    <title>扫雷 · 9×9</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="hero">
+        <p class="eyebrow">MINESWEEPER</p>
+        <h1>扫雷<span class="title-dot">.</span></h1>
+        <p class="subtitle">避开地雷，清空这片小小的雷区。</p>
+      </header>
+
+      <section class="game-card" aria-label="9乘9扫雷游戏">
+        <div class="scoreboard">
+          <div class="counter" aria-label="剩余地雷">
+            <span class="counter-label">地雷</span>
+            <span id="mine-count" class="counter-value">010</span>
+          </div>
+
+          <button id="reset-button" class="reset-button" type="button" aria-label="重新开始游戏" title="重新开始">
+            <span id="face" aria-hidden="true">🙂</span>
+          </button>
+
+          <div class="counter counter-right" aria-label="游戏时间">
+            <span class="counter-label">时间</span>
+            <span id="timer" class="counter-value">000</span>
+          </div>
+        </div>
+
+        <div id="board" class="board" role="grid" aria-label="扫雷棋盘"></div>
+
+        <div class="game-footer">
+          <p id="status" class="status" aria-live="polite">点击任意格子开始</p>
+          <div class="legend" aria-label="操作说明">
+            <span><i class="mouse-icon left-click" aria-hidden="true"></i>点击翻开</span>
+            <span><i class="mouse-icon right-click" aria-hidden="true"></i>右键 / 长按插旗</span>
+          </div>
+        </div>
+      </section>
+
+      <p class="tip"><span>小提示</span> 数字表示周围八格中的地雷数量</p>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
